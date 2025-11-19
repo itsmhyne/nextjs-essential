@@ -1,0 +1,51 @@
+{
+  "posts": [
+    {
+      "id": "1",
+      "slug": "post-1",
+      "title": "title 1",
+      "content": "Isi Konten"
+    },
+    {
+      "id": "2",
+      "slug": "post-2",
+      "title": "title 2",
+      "content": "Isi Konten"
+    },
+    { "id": "3", "slug": "post-3", "title": "title 3", "content": "Isi Konten" }
+  ],
+  "settings": {
+    "siteName": "mhy.ne_"
+  },
+  "menu": [
+    {
+      "id": "1",
+      "name": "Dashboard",
+      "sub": [
+        { "id": "1.1", "subname": "Sales" },
+        { "id": "1.2", "subname": "Karyawan" },
+        { "id": "1.3", "subname": "Bahan Baku" },
+        { "id": "1.4", "subname": "Barang Gudang" }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Utility",
+      "sub": [
+        { "id": "2.1", "subname": "Banner" },
+        { "id": "2.2", "subname": "Pengumuman" },
+        { "id": "2.3", "subname": "Promo" },
+        { "id": "12.4", "subname": "Website" }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "Setting",
+      "sub": [
+        { "id": "3.1", "subname": "Profil" },
+        { "id": "3.2", "subname": "Akun" },
+        { "id": "3.3", "subname": "Staff" }
+      ]
+    }
+  ]
+}
